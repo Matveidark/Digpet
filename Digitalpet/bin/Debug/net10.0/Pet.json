@@ -1,0 +1,11 @@
+{
+  "Name": " \u0430\u0431\u043E\u0431\u0430",
+  "Hunger": 70,
+  "Energy": 85,
+  "Happiness": 100,
+  "LastActions": [
+    "Feed",
+    "Play",
+    "Sleep"
+  ]
+}
